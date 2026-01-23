@@ -573,7 +573,7 @@ footer .container .time .day {
     color: #fff;
 }
 
-footer .container .time .day p{
+footer .container .time .day p {
     font-weight: 700;
 }
 
@@ -596,7 +596,7 @@ footer .last .icons {
     margin-top: 10px;
 }
 
-footer .last .icons a{
+footer .last .icons a {
     margin: 0 10px;
     text-decoration: none;
 }
@@ -616,7 +616,7 @@ footer .last .icons a i {
     transition-duration: .5s;
 }
 
-#Top{
+#Top {
     position: fixed;
     bottom: 30px;
     right: 30px;
@@ -635,7 +635,7 @@ footer .last .icons a i {
     z-index: 1000;
 }
 
-#Top a{
+#Top a {
     color: #fff;
     text-decoration: none;
 }
