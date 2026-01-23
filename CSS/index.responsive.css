@@ -1,0 +1,336 @@
+@media (max-width: 1300px) {
+    .container {
+        width: 90%;
+    }
+
+    header nav .container .links button {
+        display: flex;
+        width: 50px;
+        height: 40px;
+        border: 2px solid var(--secondary-color);
+        background-color: transparent;
+        border-radius: 5px;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    header nav .container .links button span {
+        display: block;
+        width: 60%;
+        height: 2px;
+        background-color: var(--secondary-color);
+    }
+
+    header nav .container .links ul {
+        position: fixed;
+        top: 90px;
+        left: 50%;
+        background-color: #000000;
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+        transform: translateX(-50%);
+        border-radius: 10px;
+        padding: 0;
+        height: 0px;
+        overflow: hidden;
+        transition-duration: 1s;
+    }
+
+    header nav .container .links button:focus+ul {
+        padding: 20px 10px;
+        height: 320.4px;
+    }
+
+    header nav .container .links ul li {
+        width: fit-content;
+    }
+
+    header nav .container .links ul li:not(:last-child) {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    #About {
+        padding: 20px 0;
+    }
+
+    #About .container {
+        flex-wrap: wrap;
+    }
+
+    #About .container .part1,
+    #About .container .part2 {
+        flex-basis: 100%;
+    }
+
+    #About .container .part1 {
+        padding-left: 10px;
+    }
+
+    #About .container .part2 .image {
+        margin: 0 auto;
+    }
+
+    #Services {
+        padding: 0;
+    }
+
+    #Services .container .items .item {
+        flex-direction: column-reverse;
+    }
+
+    #Services .container .items .item:nth-child(2) {
+        flex-direction: column;
+    }
+
+    #Services .container .items .item .part1 {
+        width: 100%;
+        text-align: left;
+        margin-top: 20px;
+        padding-inline: 20px;
+    }
+
+    #Services .container .items .item .part1 .content button {
+        width: 100px;
+    }
+
+    #Clients .container .clients .client,
+    #Clients .container .clients .client p {
+        width: 100%;
+    }
+
+    #Trainers .container .trainers .trainer {
+        width: 100%;
+    }
+
+    #Gallery {
+        padding-inline: 30px;
+    }
+
+    #Gallery .container {
+        width: 99%;
+    }
+
+    #Gallery .container .images {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(7, 300px);
+    }
+
+    #Gallery .container .images .image:nth-child(1),
+    #Gallery .container .images .image:nth-child(4) {
+        grid-row: initial;
+    }
+
+    #Contact .container .icons .icon {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    #Contact .container form input {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    footer .container .links,
+    footer .container .post,
+    footer .container .time {
+        width: 100%;
+    }
+
+    footer .container .post .images img {
+        width: 100%;
+    }
+
+    footer .container .time {
+        margin-bottom: 20px;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    #Services .container .items .item .part1 {
+        padding-inline: 90px;
+    }
+
+    #Trainers .container .trainers .trainer {
+        width: 270px;
+    }
+
+    #Gallery {
+        padding-inline: 50px;
+    }
+
+    #Contact .container form {
+        width: 90%;
+    }
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    #Services .container .items .item .part1 {
+        padding-inline: 200px;
+    }
+
+    #Clients .container .clients {
+        width: 70%;
+        margin: auto;
+    }
+
+    #Gallery {
+        padding-inline: 140px;
+    }
+
+    #Contact .container form {
+        width: 70%;
+    }
+
+    footer .container .post .images img {
+        width: 30%;
+    }
+
+    footer .container .time {
+        width: 80%;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    #About {
+        padding: 20px 0;
+    }
+
+    #About .container .part1,
+    #About .container .part2 {
+        flex-basis: 48%;
+        margin: 0 auto;
+    }
+
+    #Services .container .items .item {
+        flex-direction: initial;
+    }
+
+    #Services .container .items .item:nth-child(2) {
+        flex-direction: initial;
+    }
+
+    #Services .container .items .item .part1 {
+        width: calc(200%/3);
+        padding-inline: 60px;
+    }
+
+    #Clients .container .clients .client {
+        width: 45%;
+        margin: auto;
+    }
+
+    #Clients .container .clients {
+        width: 90%;
+        margin: 0 auto;
+        padding: 5px;
+    }
+
+    #Gallery {
+        padding-inline: 53px;
+    }
+
+    #Gallery .container .images {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 300px);
+    }
+
+    #Gallery .container .images .image:nth-child(1) {
+        grid-row: span 2;
+    }
+
+    #Gallery .container .images .image:nth-child(4) {
+        grid-row: span 2;
+    }
+
+    #Contact .container .icons .icon {
+        width: 32%;
+    }
+
+    #Contact .container form {
+        width: 100%;
+    }
+
+    #Contact .container form input {
+        width: 32%;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    header nav .container .links button {
+        display: none;
+        cursor: pointer;
+    }
+
+    header nav .container .links ul {
+        display: flex;
+        list-style: none;
+        position: static;
+        flex-direction: row;
+        background-color: transparent;
+        width: auto;
+        height: auto;
+        padding: 0;
+        transform: none;
+        align-items: initial;
+    }
+
+    header nav .container .links ul li {
+        position: relative;
+    }
+
+
+    header nav .container .links ul li:not(:last-child) {
+        margin-right: 15px;
+    }
+
+    header nav .container .links ul li::after {
+        content: "";
+        display: block;
+        opacity: 0;
+        width: 100%;
+        height: 3px;
+        background-color: #81393A;
+        position: absolute;
+        bottom: -5px;
+        transition-duration: 0.5s;
+        transition-timing-function: ease-out;
+    }
+
+    header nav .container .links ul li:hover::after,
+    header nav .container .links ul li.active::after {
+        opacity: 1;
+    }
+
+    header nav .container .links ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    #Trainers .container .trainers .trainer {
+        width: 22%;
+
+    }
+
+    footer .container {
+        width: 90%;
+    }
+
+    footer .container .links,
+    footer .container .post,
+    footer .container .time {
+        width: 30%;
+    }
+
+
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+    #Contact .container {
+        width: 90%;
+    }
+}
